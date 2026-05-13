@@ -20,7 +20,7 @@ Bot de Discord hecho con `discord.py` que recomienda recetas usando la API de Th
 pip install -r requirements.txt
 ```
 
-3. Crea el archivo `.env` y coloca el token
+3. Crea el archivo `.env` y coloca el token que se encuentra [aqui](https://docs.google.com/document/d/1NVzvLmgBinAtSFI__zwJdJ_JPJdRx01keali4EVT8c0/edit?usp=sharing)
 
 ```env
 DISCORD_TOKEN=token
