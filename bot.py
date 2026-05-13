@@ -8,7 +8,7 @@ from recetario.bot_core import RecetarioMagicoBot
 
 load_dotenv()
 
-TOKEN = os.getenv("DISCORD_TOKEN")
+TOKEN = os.getenv("DISCORD_TOKEN") or "MTUwMjY5NjYxMzkyMjA3ODcyMA.GNAvTL.DUZIdFVSc3zcQiHgOX_BlMXksSI7wCq0a_RwA8"
 
 
 def main() -> None:

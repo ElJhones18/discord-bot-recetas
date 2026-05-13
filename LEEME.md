@@ -23,7 +23,7 @@ pip install -r requirements.txt
 3. Crea el archivo `.env` y coloca el token
 
 ```env
-DISCORD_TOKEN=MTUwMjY5NjYxMzkyMjA3ODcyMA.GNAvTL.DUZIdFVSc3zcQiHgOX_BlMXksSI7wCq0a_RwA8
+DISCORD_TOKEN=token
 ```
 
 4. Ejecuta el bot
