@@ -20,16 +20,22 @@ Bot de Discord hecho con `discord.py` que recomienda recetas usando la API de Th
 pip install -r requirements.txt
 ```
 
-3. Edita `.env` y coloca el token
+3. Crea el archivo `.env` y coloca el token
 
 ```env
 DISCORD_TOKEN=MTUwMjY5NjYxMzkyMjA3ODcyMA.GNAvTL.DUZIdFVSc3zcQiHgOX_BlMXksSI7wCq0a_RwA8
 ```
 
-4. Ejecuta el bot:
+4. Ejecuta el bot
 
 ```bash
 python bot.py
+```
+
+5. Invita el bot a un servidor:
+
+```
+https://discord.com/oauth2/authorize?client_id=1502696613922078720&permissions=8515702525261888&integration_type=0&scope=bot+applications.commands
 ```
 
 ## Comandos
@@ -111,14 +117,6 @@ El bot usa una estrategia híbrida:
 2. Luego consulta el detalle de las recetas encontradas.
 3. Si hace falta, intenta una búsqueda textual con `search.php`.
 4. Si no hay resultados, avisa al usuario con un mensaje claro.
-
-## Estructura del proyecto
-
-- `bot.py` - archivo principal del bot.
-- `requirements.txt` - dependencias de Python.
-- `.env` - token del bot.
-- `.gitignore` - archivos que no deben subirse a Git.
-- `LEEME.md` - guía detallada.
 
 ### Nota técnica
 
